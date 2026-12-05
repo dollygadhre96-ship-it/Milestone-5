@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "top_themes": [
+    {"theme": "Fee and plan clarity", "items": 5},
+    {"theme": "App reliability and execution", "items": 3},
+    {"theme": "Access to funds", "items": 2}
+  ],
+  "weekly_pulse": "The 9 Sep–27 Nov 2026 public feedback sample points to fee and plan clarity, app reliability/execution, and access-to-funds concerns. Users ask if MF Prime is paid and why expense-ratio figures differ; others report glitches and redemption delays. Three actions: show BER and TER together; clarify the optional MF Prime regular-plan choice before activation; track redemption timing and app reliability. Directional sample only.",
+  "identified_fee_issue": "Users confuse the displayed Base Expense Ratio (BER) with a fund's Total Expense Ratio (TER), and conflate this with whether MF Prime itself is free. MF Prime is optional and routes future investments into regular plans; direct plans remain a separate DIY option.",
+  "explanation_bullets": [
+    "Groww displays BER as the primary expense ratio. BER reflects the scheme’s base management and operating cost; it is not the total expense figure.",
+    "TER is BER plus applicable brokerage costs, transaction costs, and statutory levies. It is reflected in the fund’s NAV and is not a separate bank-account deduction.",
+    "BER and TER can differ. TER can move with trading activity and applicable rates; a difference between displays does not by itself show a separate platform fee.",
+    "MF Prime is optional. Groww says future investments made after activation use regular plans; DIY direct-plan investing remains available separately.",
+    "Regular plans include distributor commission in scheme expenses and typically have a higher expense ratio than the same scheme’s direct plan.",
+    "For a specific fund, review its latest factsheet/SID and the plan shown on the order screen before investing."
+  ],
+  "source_links": [
+    "https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio",
+    "https://groww.in/updates/groww-introduces-groww-prime-for-mutual-funds",
+    "https://groww.in/switch"
+  ],
+  "last_checked": "2026-12-04",
+  "approval_status": "SIMULATED APPROVAL REQUIRED BEFORE LOCAL APPEND OR EMAIL DRAFT"
+}

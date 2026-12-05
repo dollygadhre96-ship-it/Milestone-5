@@ -1,0 +1,39 @@
+To: [Add internal product/support recipients]
+Subject: Weekly Product Pulse + Customer Clarification — Groww | 4 Dec 2026
+Status: Draft only — not sent
+
+WEEKLY PRODUCT PULSE
+
+Review window: 9 Sep–27 Nov 2026 (12 public feedback items from Google Play and Reddit)
+
+Top themes
+1. Fee and plan clarity (5): questions about MF Prime cost and differing expense-ratio figures.
+2. App reliability and execution (3): hangs, slow execution, glitches and refresh problems.
+3. Access to funds (2): redemption and withdrawal timing/payment concerns.
+
+User voice
+• “How to enable it ? Is it free or paid” — Reddit, 6 Nov
+• “The expense ratio displayed on Groww was just 0.26%, but ... the figure was around 1.57%.” — Reddit, 19 Nov
+• “Whenever I want to redeem money, it takes five days for the money to be credited.” — Google Play, 9 Sep
+
+Key observation: Users are combining the displayed BER/TER difference with the optional MF Prime regular-plan model, leaving the total cost and plan type unclear.
+
+Product actions
+1. Show BER and TER together with an explanation and scheme-document link.
+2. Add a clear opt-in confirmation for MF Prime that says future purchases use regular plans.
+3. Track redemption/withdrawal completion time and reliability incidents weekly.
+
+REUSABLE CUSTOMER SUPPORT SNIPPET — BER, TER & MF PRIME
+
+• Groww displays BER as the primary expense ratio. BER reflects the scheme’s base management and operating cost; it is not the total expense figure.
+• TER is BER plus applicable brokerage, transaction costs, and statutory levies. It is reflected in the fund’s NAV, not deducted separately from a bank account.
+• BER and TER can differ; TER can move with trading activity and applicable rates. A difference between displays does not by itself show a separate platform fee.
+• MF Prime is optional. Groww says future investments after activation use regular plans; direct plans remain available separately for DIY investors.
+• Regular plans include distributor commission in scheme expenses and typically have a higher expense ratio than the same scheme’s direct plan.
+• Check the plan label and latest scheme factsheet/SID before placing an order.
+
+Sources: https://groww.in/updates/groww-now-shows-base-expense-ratio-instead-of-total-expense-ratio
+https://groww.in/updates/groww-introduces-groww-prime-for-mutual-funds
+https://groww.in/switch
+
+Last checked: 4 Dec 2026
